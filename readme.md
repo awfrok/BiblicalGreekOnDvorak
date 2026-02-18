@@ -1,4 +1,4 @@
-# Biblical Hebrew On Dvorak Layout 
+# Biblical Greek On Dvorak Layout 
 
 음가를 기준으로 하여 성서 그리스어 글쇠배열을 Dvorak에 어울리에 배열함
 
@@ -16,4 +16,5 @@ Biblical Greek populated on Dvorak according to sound.
 ## How to use on Windows
 
 - `Ctrl`+`Alt`+`F7` turns on Greek input mode.
+
 - `Ctrl`+`Alt`+`F8` turns off Greek input mode.
